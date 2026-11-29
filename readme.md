@@ -1,8 +1,8 @@
-# SIC-25-26-TeamXX
+# SIC-25-26-Team140
 
-## Capstone Project: AI Mobile Security Threat Analyzer
+# Capstone Project: AI Mobile Security Threat Analyzer
 
-**Project ID:** [Insert Project ID]
+Project ID: [Insert Project ID]
 
 ------------------------------------------------------------------------
 
@@ -88,9 +88,9 @@ Additionally, the app includes an isolated model self-test module (`TUANDROMD_an
 
 | S.No. | Name of Members | SIC ID | Email ID (GitHub) | Role in Project | Primary Skills |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kamal Kumar | [Enter SIC ID] | [Enter Email ID] | Team Leader | Python, Kotlin, Android Development, ML |
-| 2 | Tanisha | [Enter SIC ID] | [Enter Email ID] | Data Lead | Python, Pandas, NumPy, Data Preprocessing |
-| 3 | Shubham | [Enter SIC ID] | [Enter Email ID] | Data Model Builder | Python, Scikit-learn, Random Forest, ONNX |
+| 1 | Kamal Kumar | SIC202607961 | kamaldrubra04@gmail.com | Team Leader | Python, Kotlin, Android Development, ML |
+| 2 | Tanisha | SIC202607999 | [Enter Email ID] | Data Lead | Python, Pandas, NumPy, Data Preprocessing |
+| 3 | Shubham | SIC202608796 | [Enter Email ID] | Data Model Builder | Python, Scikit-learn, Random Forest, ONNX |
 | 4 | Palak | [Enter SIC ID] | [Enter Email ID] | Presentation and Demo | Python, Technical Documentation, Presentation |
 
 ## Key Features
